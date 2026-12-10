@@ -1,0 +1,6 @@
+name: sources-footer
+version: "1.0.0"
+description: Ends answers built on web pages with the list of pages actually read.
+provides_hooks:
+  - transform_tool_result
+  - transform_llm_output
