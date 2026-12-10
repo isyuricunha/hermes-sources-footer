@@ -1,6 +1,16 @@
 # Hermes Sources Footer
 
-A standalone extension for Hermes Agent.
+Append a bounded source list to Hermes answers based on successful page-opening tool calls.
+
+## Purpose and use cases
+
+Make web-grounded answers easier to trace when the response has no URLs. Track successful recognized extraction or navigation calls within the current turn and append a short Sources or Fontes section; this does not verify every claim.
+
+Typical use cases:
+
+- Add source links to a research answer that would otherwise contain none.
+- Retain traceability when an extraction tool opens several documentation pages.
+- Avoid duplicating citations in answers that already include a URL.
 
 ## Installation
 
